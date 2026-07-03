@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "aurora-discovery-design-system-mr4pab42",
+  "title": "Aurora Discovery Design System",
+  "version": "0.1.0",
+  "description": "--- name: Aurora Discovery Design System description: Reusable Claude Design skill package for Aurora Discovery family nature-discovery and travel-education artifacts, with source-backed tokens, fonts, preview cards, UI ",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "candidateId": "b6590d21-c7ff-4f74-941b-890671f08ce8",
+  "projectId": "ds-discover-wonderful-destinations-worth-design-system",
+  "runId": "d8e2e68b-c193-4bae-99b8-bb6d4cd6af14",
+  "conversationId": "afe040c9-4d03-470a-898e-d81f4fa8e208",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1783068934804
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 7881,
+      "copied": true
+    }
+  ]
+}
